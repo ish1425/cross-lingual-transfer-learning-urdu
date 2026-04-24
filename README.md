@@ -2,6 +2,10 @@
 
 Binary sentiment classification (positive / negative) for Urdu and Roman-Urdu text using fine-tuned `distilbert-base-multilingual-cased`, served via FastAPI.
 
+## Demo UI
+
+![Urdu Sentiment Analysis Demo](assets/demo-ui.jpeg)
+
 ## Files
 
 | File | Purpose |
